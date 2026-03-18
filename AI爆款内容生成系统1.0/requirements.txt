@@ -1,0 +1,5 @@
+streamlit>=1.36
+requests>=2.31
+wordcloud>=1.9.3
+matplotlib>=3.8
+jieba>=0.42.1
